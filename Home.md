@@ -1,10 +1,11 @@
 ## What is metrics-elasticsearch?
 
-A Kibana-friendly Elasticsearch reporter for the [awesome Metrics library by Dropwizard](http://metrics.dropwizard.io/).
+A [Kibana](http://www.elasticsearch.org/overview/kibana/)-friendly [Elasticsearch](http://www.elasticsearch.org/) reporter for the [awesome Metrics library by Dropwizard](http://metrics.dropwizard.io/).
 
 ## Awesome. How do I get started?
 
 * [Using the metrics-elasticsearch library](https://github.com/tomcashman/metrics-elasticsearch/wiki/Using-the-metrics-elasticsearch-library)
+* Compatability
 * [Maven dependencies](https://github.com/tomcashman/metrics-elasticsearch/wiki/Maven-Dependencies)
 * [Gradle dependencies](https://github.com/tomcashman/metrics-elasticsearch/wiki/Gradle-Dependencies)
 
