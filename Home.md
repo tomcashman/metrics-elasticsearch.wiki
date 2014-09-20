@@ -5,7 +5,7 @@ A [Kibana](http://www.elasticsearch.org/overview/kibana/)-friendly [Elasticsearc
 ## Awesome. How do I get started?
 
 * [Using the metrics-elasticsearch library](https://github.com/tomcashman/metrics-elasticsearch/wiki/Using-the-metrics-elasticsearch-library)
-* Compatability
+* [Compatibility](https://github.com/tomcashman/metrics-elasticsearch/wiki/Compatibility)
 * [Maven dependencies](https://github.com/tomcashman/metrics-elasticsearch/wiki/Maven-Dependencies)
 * [Gradle dependencies](https://github.com/tomcashman/metrics-elasticsearch/wiki/Gradle-Dependencies)
 
