@@ -4,7 +4,7 @@ First you'll need to add your Maven repository to your build.gradle.
 repositories {
    mavenLocal()
    mavenCentral()
-   maven { url "http://maven.viridiansoftware.com/content/repositories/releases/ }
+   maven { url "http://viridiansoftware.com/maven/content/repositories/releases/" }
 }
 ```
 
