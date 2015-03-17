@@ -5,7 +5,7 @@ First you'll need to add our Maven repository to your pom.xml
 	<repository>
 		<id>viridansoftware</id>
 		<name>Viridian Software repository</name>
-		<url>http://maven.viridiansoftware.com/content/groups/public/</url>
+		<url>http://viridiansoftware.com/maven/content/repositories/releases/</url>
 	</repository>
 </repositories>
 ```
