@@ -1,10 +1,15 @@
-First you'll need to add your Maven repository to your build.gradle.
+First you'll need to check out the repository and run
+
+```
+gradle clean install
+```
+
+Than add maven local to your build.gradle.
 
 ```groovy
 repositories {
    mavenLocal()
    mavenCentral()
-   maven { url "http://viridiansoftware.com/maven/content/repositories/releases/" }
 }
 ```
 
