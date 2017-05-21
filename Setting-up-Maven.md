@@ -1,13 +1,7 @@
-First you'll need to add our Maven repository to your pom.xml
+First you'll need to check out the repository and run
 
-```xml
-<repositories>
-	<repository>
-		<id>viridansoftware</id>
-		<name>Viridian Software repository</name>
-		<url>http://viridiansoftware.com/maven/content/repositories/releases/</url>
-	</repository>
-</repositories>
+```
+gradle clean install
 ```
 
 There are separate dependencies depending on which reporter you would like to use.
